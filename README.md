@@ -1,10 +1,10 @@
 # Vehículos 3D de España
 
-594 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
+690 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
 
 ## Descargas
 
-Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (24 GB en total), no en el código del repositorio.
+Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (26 GB en total), no en el código del repositorio.
 
 | Colección | Modelos | Descarga |
 |---|---|---|
@@ -30,6 +30,12 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Grúas de mudanzas | 10 | [Gruas-de-mudanzas-10.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Gruas-de-mudanzas-10.zip) · 231 MB |
 | Aviones de combate | 20 | [Aviones-de-combate-20.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Aviones-de-combate-20.zip) · 87 MB |
 | Camiones de Mercadona | 10 | [Camiones-Mercadona-10.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Camiones-Mercadona-10.zip) · 247 MB |
+| Policías | 20 | [Policias-20.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Policias-20.zip) · 872 MB |
+| Forestales y emergencias | 16 | [Forestales-y-emergencias-16.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Forestales-y-emergencias-16.zip) · 466 MB |
+| Taxis y servicios | 16 | [Taxis-y-servicios-16.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Taxis-y-servicios-16.zip) · 232 MB |
+| Deportivos modernos | 16 | [Deportivos-modernos-16.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Deportivos-modernos-16.zip) · 608 MB |
+| Bicicletas y quads | 14 | [Bicicletas-y-quads-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Bicicletas-y-quads-14.zip) · 173 MB |
+| Helicópteros y avionetas | 14 | [Helicopteros-y-avionetas-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Helicopteros-y-avionetas-14.zip) · 75 MB |
 | Versiones alternativas y Renault Kangoo | – | [Versiones-alternativas-y-Renault-Kangoo.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Versiones-alternativas-y-Renault-Kangoo.zip) · 1015 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
@@ -143,6 +149,42 @@ Si una colección viene en partes, descomprímelas todas en la misma carpeta. La
 <details><summary>Camiones de Mercadona</summary>
 
 ![Camiones de Mercadona](imagenes/camiones-mercadona.jpg)
+
+</details>
+
+<details><summary>Policías</summary>
+
+![Policías](imagenes/policias.jpg)
+
+</details>
+
+<details><summary>Forestales y emergencias</summary>
+
+![Forestales y emergencias](imagenes/forestales-y-emergencias.jpg)
+
+</details>
+
+<details><summary>Taxis y servicios</summary>
+
+![Taxis y servicios](imagenes/taxis-y-servicios.jpg)
+
+</details>
+
+<details><summary>Deportivos modernos</summary>
+
+![Deportivos modernos](imagenes/deportivos-modernos.jpg)
+
+</details>
+
+<details><summary>Bicicletas y quads</summary>
+
+![Bicicletas y quads](imagenes/bicicletas-y-quads.jpg)
+
+</details>
+
+<details><summary>Helicópteros y avionetas</summary>
+
+![Helicópteros y avionetas](imagenes/helicopteros-y-avionetas.jpg)
 
 </details>
 
