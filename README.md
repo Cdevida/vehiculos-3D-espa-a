@@ -4,12 +4,12 @@
 
 ## Descargas
 
-Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (26 GB en total), no en el código del repositorio.
+Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (25 GB en total), no en el código del repositorio.
 
 | Colección | Modelos | Descarga |
 |---|---|---|
 | Coches históricos | 22 | [Coches-historicos-22.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Coches-historicos-22.zip) · 870 MB |
-| España 2000 | 24 | [Espana-2000-24-parte1-turismos.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2000-24-parte1-turismos.zip) · 1300 MB<br>[Espana-2000-24-parte2-furgonetas-y-visor.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2000-24-parte2-furgonetas-y-visor.zip) · 1126 MB |
+| España 2000 | 24 | [Espana-2000-24-parte1-turismos.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2000-24-parte1-turismos.zip) · 1300 MB<br>[Espana-2000-24-parte2-furgonetas-y-visor.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2000-24-parte2-furgonetas-y-visor.zip) · 1129 MB |
 | España 2010–2020 | 30 | [Espana-2010-2020-30-parte1-turismos.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2010-2020-30-parte1-turismos.zip) · 1814 MB<br>[Espana-2010-2020-30-parte2-visor.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Espana-2010-2020-30-parte2-visor.zip) · 803 MB |
 | Coches de lujo | 20 | [Coches-de-lujo-20.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Coches-de-lujo-20.zip) · 1329 MB |
 | Motos | 94 | [Motos-94.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Motos-94.zip) · 1073 MB |
@@ -39,7 +39,6 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Vehículos de aeropuerto | 12 | [Aeropuerto-12.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Aeropuerto-12.zip) · 191 MB |
 | Trenes, metro y tranvías | 14 | [Trenes-metro-y-tranvias-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Trenes-metro-y-tranvias-14.zip) · 183 MB |
 | Coches a petición | 3 | [Coches-a-peticion-3.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Coches-a-peticion-3.zip) · 116 MB |
-| Versiones alternativas y Renault Kangoo | – | [Versiones-alternativas-y-Renault-Kangoo.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Versiones-alternativas-y-Renault-Kangoo.zip) · 1015 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
 
