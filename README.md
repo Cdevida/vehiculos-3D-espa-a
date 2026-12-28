@@ -1,10 +1,10 @@
 # Vehículos 3D de España
 
-554 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
+594 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
 
 ## Descargas
 
-Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (23 GB en total), no en el código del repositorio.
+Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/tag/v1.0) (24 GB en total), no en el código del repositorio.
 
 | Colección | Modelos | Descarga |
 |---|---|---|
@@ -27,6 +27,9 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Obra: carreteras | 20 | [Obra-carreteras-20.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Obra-carreteras-20.zip) · 325 MB |
 | Vehículos agrarios | 30 | [Vehiculos-agrarios-30.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Vehiculos-agrarios-30.zip) · 450 MB |
 | Vehículos mineros | 25 | [Vehiculos-mineros-25.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Vehiculos-mineros-25.zip) · 333 MB |
+| Grúas de mudanzas | 10 | [Gruas-de-mudanzas-10.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Gruas-de-mudanzas-10.zip) · 231 MB |
+| Aviones de combate | 20 | [Aviones-de-combate-20.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Aviones-de-combate-20.zip) · 87 MB |
+| Camiones de Mercadona | 10 | [Camiones-Mercadona-10.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Camiones-Mercadona-10.zip) · 247 MB |
 | Versiones alternativas y Renault Kangoo | – | [Versiones-alternativas-y-Renault-Kangoo.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Versiones-alternativas-y-Renault-Kangoo.zip) · 1015 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
@@ -125,6 +128,24 @@ Si una colección viene en partes, descomprímelas todas en la misma carpeta. La
 
 </details>
 
+<details><summary>Grúas de mudanzas</summary>
+
+![Grúas de mudanzas](imagenes/gruas-de-mudanzas.jpg)
+
+</details>
+
+<details><summary>Aviones de combate</summary>
+
+![Aviones de combate](imagenes/aviones-de-combate.jpg)
+
+</details>
+
+<details><summary>Camiones de Mercadona</summary>
+
+![Camiones de Mercadona](imagenes/camiones-mercadona.jpg)
+
+</details>
+
 ## Licencia
 
 [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE). Puedes usarlos, modificarlos y venderlos, también en juegos comerciales, si citas al autor. Por ejemplo:
@@ -133,4 +154,4 @@ Si una colección viene en partes, descomprímelas todas en la misma carpeta. La
 
 Los visores incluyen [three.js](https://threejs.org), con licencia MIT.
 
-Los modelos se han creado con ayuda de inteligencia artificial y son aproximaciones, no réplicas exactas. Los nombres y las marcas pertenecen a sus dueños, se usan solo para identificar cada vehículo y la licencia no los cubre. Este proyecto no tiene relación con los fabricantes.
+Los modelos se han creado con ayuda de inteligencia artificial y son aproximaciones, no réplicas exactas. Los nombres y las marcas pertenecen a sus dueños, se usan solo para identificar cada vehículo y la licencia no los cubre. Este proyecto no tiene relación con los fabricantes ni con las empresas u organismos representados.
