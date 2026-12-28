@@ -1,6 +1,6 @@
 # Vehículos 3D de España
 
-690 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
+702 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
 
 ## Descargas
 
@@ -36,6 +36,7 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Deportivos modernos | 16 | [Deportivos-modernos-16.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Deportivos-modernos-16.zip) · 608 MB |
 | Bicicletas y quads | 14 | [Bicicletas-y-quads-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Bicicletas-y-quads-14.zip) · 173 MB |
 | Helicópteros y avionetas | 14 | [Helicopteros-y-avionetas-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Helicopteros-y-avionetas-14.zip) · 75 MB |
+| Vehículos de aeropuerto | 12 | [Aeropuerto-12.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Aeropuerto-12.zip) · 191 MB |
 | Versiones alternativas y Renault Kangoo | – | [Versiones-alternativas-y-Renault-Kangoo.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Versiones-alternativas-y-Renault-Kangoo.zip) · 1015 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
@@ -185,6 +186,12 @@ Si una colección viene en partes, descomprímelas todas en la misma carpeta. La
 <details><summary>Helicópteros y avionetas</summary>
 
 ![Helicópteros y avionetas](imagenes/helicopteros-y-avionetas.jpg)
+
+</details>
+
+<details><summary>Vehículos de aeropuerto</summary>
+
+![Vehículos de aeropuerto](imagenes/aeropuerto.jpg)
 
 </details>
 
