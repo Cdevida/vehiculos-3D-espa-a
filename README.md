@@ -1,6 +1,6 @@
 # Vehículos 3D de España
 
-721 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
+723 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
 
 ## Descargas
 
@@ -40,6 +40,7 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Trenes, metro y tranvías | 14 | [Trenes-metro-y-tranvias-14.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Trenes-metro-y-tranvias-14.zip) · 183 MB |
 | Coches a petición | 3 | [Coches-a-peticion-3.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Coches-a-peticion-3.zip) · 116 MB |
 | Coche y moto de reparto de pizzas (9 skins) | 2 | [Reparto-de-pizzas-2.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Reparto-de-pizzas-2.zip) · 106 MB |
+| Land Cruiser de la Guardia Civil con defensa (rotulado y camuflado) | 2 | [Guardia-Civil-Land-Cruiser-2.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Guardia-Civil-Land-Cruiser-2.zip) · 94 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
 
@@ -241,6 +242,12 @@ Los datos del mapa no llevan la licencia CC BY de los modelos: son de © colabor
 <details><summary>Coche y moto de reparto de pizzas (9 skins)</summary>
 
 ![Coche y moto de reparto de pizzas (9 skins)](imagenes/reparto-de-pizzas.jpg)
+
+</details>
+
+<details><summary>Land Cruiser de la Guardia Civil con defensa (rotulado y camuflado)</summary>
+
+![Land Cruiser de la Guardia Civil con defensa (rotulado y camuflado)](imagenes/guardia-civil-land-cruiser.jpg)
 
 </details>
 
