@@ -1,6 +1,6 @@
 # Vehículos 3D de España
 
-730 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
+731 vehículos en 3D para juegos y escenas: coches, motos, camiones, autobuses, barcos, aviones, helicópteros, bicicletas y maquinaria. Cada modelo trae su escena de Blender y cuatro archivos GLB, del más detallado (LOD0) al más ligero (LOD3).
 
 ## Descargas
 
@@ -48,6 +48,7 @@ Los modelos están en [Releases](https://github.com/Cdevida/vehiculos-3D-espa-a/
 | Hummer H2 del GEO (negro y Policía Nacional) | 1 | [GEO-Hummer-H2-1.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/GEO-Hummer-H2-1.zip) · 68 MB |
 | BMR-600 6×6 del GEO (negro y Policía Nacional) | 1 | [GEO-BMR-600-1.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/GEO-BMR-600-1.zip) · 40 MB |
 | Dodge Ram 3500 del GEO con plataforma de asalto (negro y Policía Nacional) | 1 | [GEO-Dodge-Ram-3500-1.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/GEO-Dodge-Ram-3500-1.zip) · 49 MB |
+| Todoterreno blindado BR6 del GEO, diseño propio (negro y Policía Nacional) | 1 | [GEO-Blindado-BR6-1.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/GEO-Blindado-BR6-1.zip) · 95 MB |
 
 Si una colección viene en partes, descomprímelas todas en la misma carpeta. Las que incluyen `Visor.html` se pueden ver en el navegador, sin conexión.
 
@@ -297,6 +298,12 @@ Los datos del mapa no llevan la licencia CC BY de los modelos: son de © colabor
 <details><summary>Dodge Ram 3500 del GEO con plataforma de asalto (negro y Policía Nacional)</summary>
 
 ![Dodge Ram 3500 del GEO con plataforma de asalto (negro y Policía Nacional)](imagenes/geo-dodge-ram-3500.jpg)
+
+</details>
+
+<details><summary>Todoterreno blindado BR6 del GEO, diseño propio (negro y Policía Nacional)</summary>
+
+![Todoterreno blindado BR6 del GEO, diseño propio (negro y Policía Nacional)](imagenes/geo-blindado-br6.jpg)
 
 </details>
 
