@@ -45,6 +45,23 @@ Si una colección viene en partes, descomprímelas todas en la misma carpeta. La
 
 `SHA256SUMS.txt`, también en Releases, sirve para comprobar las descargas.
 
+<!-- señales -->
+## Señales, carteles y semáforos de España
+
+Colección aparte, no contada entre los vehículos: 4.672 archivos GLB, cada pieza sola y con su poste o soporte, con tres niveles de detalle (LOD0 a LOD2) dentro del mismo archivo.
+
+- **Señales:** las del catálogo oficial de 2025, en varios tamaños, con sus velocidades, versiones de obra y varias lenguas, y 68 antiguas que aún se ven por la calle.
+- **Carteles:** las 98 plantillas oficiales, pórticos de 2 a 4 carriles y doce salidas reales de autopista y autovía con su secuencia completa.
+- **Pueblos:** carteles en blanco, límites de las 17 comunidades y las 50 provincias, la lista de 60.801 nombres de España y un programa de Python que pone el nombre que elijas en el cartel.
+- **Semáforos, balizas y placas de calle:** luces independientes, cruce completo, paso a nivel con barrera animada, material de obra y placas de ocho ciudades.
+
+- [Senales-Espana.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Senales-Espana.zip) · 632 MB
+
+Empieza por `LEEME.md` y busca cualquier pieza en `Indice.csv`. Son modelos para juegos y escenas, sin valor técnico ni oficial. Los dibujos parten del BOE, los nombres proceden del INE, la letra CCRIGE lleva licencia SIL OFL 1.1 y las distancias de los ejemplos se midieron con datos de © colaboradores de OpenStreetMap (ODbL).
+
+![Señales, carteles y semáforos de España](imagenes/senales.jpg)
+<!-- /señales -->
+
 ## Algunas colecciones
 
 <details><summary>Motos</summary>
