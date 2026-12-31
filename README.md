@@ -62,6 +62,18 @@ Empieza por `LEEME.md` y busca cualquier pieza en `Indice.csv`. Son modelos para
 ![Señales, carteles y semáforos de España](imagenes/senales.jpg)
 <!-- /señales -->
 
+<!-- carreteras -->
+## Mapa de carreteras de España
+
+Mapa para el navegador que funciona sin conexión: autopistas, autovías, nacionales, carreteras locales, calles, pistas y vías de tren. Traza rutas entre poblaciones por las carreteras principales, sigue una carretera entera, busca calles y caminos por su nombre y da la latitud y la longitud de cualquier punto.
+
+- [Carreteras-de-Espana.zip](https://github.com/Cdevida/vehiculos-3D-espa-a/releases/download/v1.0/Carreteras-de-Espana.zip) · 111 MB
+
+Descomprime el ZIP entero y abre `Mapa.html`; la carpeta `Locales` tiene que quedarse a su lado.
+
+Los datos del mapa no llevan la licencia CC BY de los modelos: son de © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), con licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), a 28 y 29/12/2026. Contornos: IGN y Natural Earth. Motor: [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js), con licencia BSD.
+<!-- /carreteras -->
+
 ## Algunas colecciones
 
 <details><summary>Motos</summary>
